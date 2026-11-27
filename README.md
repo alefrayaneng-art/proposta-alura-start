@@ -1,5 +1,7 @@
 # Proposta para a Start by Alura · gestão da turma e percurso do estudante
 
+[**Abrir o protótipo interativo no navegador**](https://alefrayaneng-art.github.io/proposta-alura-start/)
+
 ## Como explorar o protótipo
 
 Baixe e abra [index.html](index.html) no navegador. O HTML funciona offline. Os cartões abrem listas, o quiz calcula os pontos e a projeção permite testar uma ligação. Em Indicadores da turma, alterne o período e abra uma atividade. Use Ver como estudante para testar a retomada. Em Quiz da unidade, selecione Conduzir em tela única para registrar as escolhas de três equipes e gerar o relatório. O progresso do percurso demonstrativo fica salvo neste navegador quando o armazenamento local está disponível.
